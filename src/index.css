@@ -1,0 +1,30 @@
+body {
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Light mode */
+body.light {
+  background: linear-gradient(120deg, #f5f7fa, #e4ebf5);
+  color: #111827;
+}
+
+/* Dark mode */
+body.dark {
+  background: linear-gradient(120deg, #1f2937, #111827);
+  color: #e5e7eb;
+}
+
+
+.dark body {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+
+/* Cards */
+.dark .student-card {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+/* Header already handled */

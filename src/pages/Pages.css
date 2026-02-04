@@ -1,0 +1,242 @@
+.page {
+  padding: 40px;
+  transition: color 0.3s;
+}
+
+/* Light mode text */
+.page h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.page p {
+  color: #555;
+  max-width: 600px;
+}
+
+/* Dark mode overrides */
+.dark .page h2 {
+  color: #e5e7eb; /* light text */
+}
+
+.dark .page p {
+  color: #d1d5db; /* slightly lighter gray for dark mode */
+}
+
+/* Grid layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Status messages */
+.status {
+  padding: 40px;
+  font-size: 18px;
+}
+
+.status.error {
+  color: crimson;
+}
+
+.home-wrapper {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 20px;
+  background: var(--card-bg, #f9fbff);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.1);
+  color: var(--text-color, #1f2937);
+  transition: background 0.3s, color 0.3s;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Dark mode overrides */
+.dark .home-wrapper {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+/* Layout flex for top section */
+.home-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+/* Welcome section */
+.welcome-section {
+  flex: 1 1 400px;
+  min-width: 280px;
+}
+
+.welcome-section h2 {
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: var(--accent, #2563eb);
+}
+
+.welcome-section .subtext {
+  font-size: 16px;
+  color: var(--text-muted, #4b5563);
+  margin-bottom: 20px;
+}
+
+.personal-info p {
+  margin: 4px 0;
+  font-size: 18px;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 8px 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-right: 12px;
+  transition: background-color 0.3s;
+}
+
+.primary-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.primary-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.secondary-btn {
+  background-color: #e0e7ff;
+  color: #2563eb;
+}
+
+.secondary-btn:hover {
+  background-color: #c7d2fe;
+}
+
+/* Student cards preview */
+.student-cards-preview {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.student-card-preview {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.08);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #1f2937;
+  font-size: 14px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dark .student-card-preview {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+.student-initials {
+  background-color: #c7d2fe;
+  color: #2563eb;
+  font-weight: 700;
+  font-size: 16px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.student-info {
+  flex-grow: 1;
+}
+
+.student-name {
+  font-weight: 600;
+}
+
+.student-course {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.student-year {
+  background: #fde68a;
+  border-radius: 12px;
+  padding: 6px 10px;
+  font-weight: 600;
+  color: #92400e;
+}
+
+.dark .student-year {
+  background: #b45309;
+  color: #fef3c7;
+}
+
+.student-actions button {
+  margin-left: 8px;
+  background: #e0e7ff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #2563eb;
+  transition: background-color 0.3s;
+}
+
+.student-actions button:hover {
+  background: #c7d2fe;
+}
+
+/* Features section */
+.features-section {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  flex: 1 1 30%;
+  background: #eef2ff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.05);
+  color: #334155;
+  transition: background 0.3s, color 0.3s;
+  font-size: 14px;
+}
+
+.dark .feature-card {
+  background: #374151;
+  color: #d1d5db;
+}
+
+.feature-card h4 {
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.feature-card p {
+  line-height: 1.4;
+}
+
